@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ألوان البراند الأساسية - زمردي هادي يبعث على الثقة -->
+    <color name="primary">#0F766E</color>
+    <color name="primary_dark">#115E59</color>
+    <color name="primary_light">#CCFBF1</color>
+
+    <!-- خلفيات مريحة للعين -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="outline_subtle">#E2E8F0</color>
+
+    <!-- ألوان النصوص -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+
+    <!-- ألوان الحالات المالية -->
+    <color name="income_green">#10B981</color>
+    <color name="income_bg">#ECFDF5</color>
+
+    <color name="expense_red">#EF4444</color>
+    <color name="expense_bg">#FEF2F2</color>
+
+    <color name="debt_amber">#F59E0B</color>
+    <color name="debt_bg">#FFFBEB</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
